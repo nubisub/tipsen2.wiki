@@ -1,14 +1,26 @@
-Welcome to the tipsen2 wiki!
+# Welcome to the tipsen2 wiki!
 
-Otomasi Absen Sipadung dengan menggunakan [node-cron](https://nodecron.com/node-cron/) dan [puppeeter](https://pptr.dev/)
+## Otomasi Absen Sipadung dengan menggunakan [node-cron](https://nodecron.com/node-cron/) dan [puppeeter](https://pptr.dev/)
 
-Cara Kerja
+## Cara Kerja
 1. Puppeeter berfungsi sebagai headless browser yang berjalan di server
 2. node-cron berguna untuk melakukan cron job
-3. Puppeeter akan berjalan 10 menit sebelum sesi dimulai (trigger dengan cron job)
+3. Puppeeter akan berjalan 9 menit sebelum sesi dimulai (trigger dengan cron job)
+
+## Report
 
 |          | rate | avg time (detik) |
 |:--------:|------|----------|
 | minggu 1 | 4/4  | 23       |
 |          |      |          |
 |          |      |          |
+
+## Instalasi
+1. Fork
+2. Deploy di [railway](https://railway.app/)   (dapat berjalan selama 21 hari perbulannya)
+3. Isi Environment
+   ```
+   SITE="website perkuliahan"
+   NIM="your_nim"
+   PASSWORD="your_password"
+   ```
