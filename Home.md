@@ -9,13 +9,13 @@
 
 ## Report
 
-|          | rate | avg time (detik) |
-|:--------:|------|----------|
-| week 2 | 4/4  | 23       |
-| week 3 | 5/5  | 25.6     |
-| week 4 | server sipadung error    |
-| week 5 | 8/8  | 23.1     |
-|          |      |          |
+|          | rate | avg time (detik) |        |
+|:--------:|------|----------|---------|
+| week 2 | 4/4  | 23       |        |
+| week 3 | 5/5  | 25.6     |        |
+| week 4 |   | | server sipadung error |
+| week 5 | 8/8  | 23.1     |        |
+| week 6 | 5/7  | 16.3         | 2x ganti selector |
 
 ## Instalasi
 1. Fork
