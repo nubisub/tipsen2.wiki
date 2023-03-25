@@ -16,6 +16,7 @@
 | week 4 |   | | server sipadung error |
 | week 5 | 8/8  | 23.1     |        |
 | week 6 | 5/7  | 16.3         | 2x ganti selector |
+| week 7 | 5/7  | 41           | idk |
 
 ## Instalasi
 1. Fork
